@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherVision Pro</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+
+            <h1>
+                <i class="fa-solid fa-cloud-sun"></i>
+                WeatherVision Pro
+            </h1>
+
+            <button id="themeToggle">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+        </header>
+
+        <!-- Search -->
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Search any city...">
+
+            <button id="searchBtn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+            <button id="geoBtn">
+                <i class="fa-solid fa-location-crosshairs"></i>
+            </button>
+
+        </div>
+
+        <p id="status"></p>
+
+        <!-- Main Weather Card -->
+
+        <div class="weather-card">
+
+            <h2 id="placeName">Mumbai</h2>
+
+            <div class="weather-icon">
+                ☀️
+            </div>
+
+            <h1 id="temp">31°C</h1>
+
+            <p id="condition">
+                Partly Cloudy
+            </p>
+
+        </div>
+
+        <!-- Weather Details -->
+
+       <!-- Weather Details -->
+
+<div class="details">
+
+    <div class="detail-card">
+        💧
+        <h3 id="humidity">65%</h3>
+        <p>Humidity</p>
+    </div>
+
+    <div class="detail-card">
+        💨
+        <h3 id="wind">15 km/h</h3>
+        <p>Wind</p>
+    </div>
+
+    <div class="detail-card">
+        🌡
+        <h3 id="pressure">1012 hPa</h3>
+        <p>Pressure</p>
+    </div>
+
+    <div class="detail-card">
+        ☁
+        <h3 id="cloud">40%</h3>
+        <p>Cloud Cover</p>
+    </div>
+
+    <!-- New Card -->
+    <div class="detail-card">
+        🌅
+        <h3 id="sunrise">--:--</h3>
+        <p>Sunrise</p>
+    </div>
+
+    <!-- New Card -->
+    <div class="detail-card">
+        🌇
+        <h3 id="sunset">--:--</h3>
+        <p>Sunset</p>
+    </div>
+
+</div>
+
+        <!-- Hourly Forecast -->
+
+        <section>
+
+            <h2>Hourly Forecast</h2>
+
+            <div id="hourlyForecast" class="hourly-scroll">
+
+            </div>
+
+        </section>
+
+        <!-- Weekly Forecast -->
+
+        <section>
+
+            <h2>7 Day Forecast</h2>
+
+            <div id="forecast" class="forecast-grid">
+
+            </div>
+
+        </section>
+
+    </div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+
+</html>
