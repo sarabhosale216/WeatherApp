@@ -67,7 +67,7 @@ WeatherVision-Pro/
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/sarabhosale216/WeatherApp.git
+git clone https://github.com/sarabhosale216/WeatherVision-Pro
 ```
 
 2. Open the project folder.
